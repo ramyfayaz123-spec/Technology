@@ -56,9 +56,9 @@
   <h1>Artificial Intelligence 🤖</h1>
   <p>The Future of Technology</p>
 </header><nav>
-  <a href="#about">About</a>
-  <a href="#uses">Uses</a>
-  <a href="#future">Future</a>
+  <a href="#about">About The</a>
+  <a href="#uses">Uses Of AI</a>
+  <a href="#future">In Future</a>
 </nav><section id="about">
   <div class="card">
     <h2>What is AI?</h2>
